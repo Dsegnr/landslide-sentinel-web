@@ -1,6 +1,8 @@
 # 边坡哨兵 · 多传感器监测与分级预警 Web
 
-React / TypeScript + FastAPI 的监测与预警可视化项目。比赛已结束，现公开 Web 工程快照供技术展示。
+React / TypeScript + FastAPI 的监测与预警可视化项目。公开仓库收录 Web 工程快照和本地运行说明。
+
+**竞赛成果**　《边坡哨兵：空天地一体化滑坡监测预警系统》获 2026 年第十届中国（国际）传感器创新创业大赛河南赛区高校组创新应用类二等奖。
 
 ## 演示与截图
 
@@ -60,4 +62,4 @@ python tests/test_auth.py
 
 Web 骨架参考团队 [XINGTU](https://github.com/Talent-Star-Map/XINGTU)，使用 React、FastAPI、Three.js、Leaflet、ECharts 等第三方组件，各自权利与许可证保持。此仓库为源码公开展示，尚未另行授予覆盖所有代码和素材的统一开源许可证。
 
-本次从本地 Web 工作区按白名单创建全新历史，不公开旧私有仓库的研究文件与历史。文件哈希见 [发布清单](docs/release-manifest.json)。当前检查结果见 [验证记录](docs/VALIDATION.md)。
+本次从本地 Web 工作区按白名单创建全新历史，不公开旧私有仓库的研究文件与历史。2026-11-10 导出快照的文件哈希见[当时的发布清单](docs/release-manifest.json)。当前检查结果见 [验证记录](docs/VALIDATION.md)。
