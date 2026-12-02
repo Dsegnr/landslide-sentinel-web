@@ -4,9 +4,9 @@ React / TypeScript + FastAPI 的监测与预警可视化项目。公开仓库收
 
 **竞赛成果**　《边坡哨兵：空天地一体化滑坡监测预警系统》获 2026 年第十届中国（国际）传感器创新创业大赛河南赛区高校组创新应用类二等奖。
 
-## 演示与截图
+## 网站状态与本地体验
 
-当前演示方式、界面资料和本地体验入口见 [演示说明](docs/DEMO.md)。
+网站已下线。可按[本地运行步骤](#本地运行)启动 Web 工程，或查看[固定演示场景、地形资源与数据说明](docs/DEMO.md)。
 
 ## 已实现的工程功能
 
@@ -20,7 +20,7 @@ React / TypeScript + FastAPI 的监测与预警可视化项目。公开仓库收
 
 ## 本地运行
 
-需要 Python 3.12、Node.js 与 npm。以下使用独立本地 SQLite，不连接演示数据库。
+需要 Python 3.12、Node.js 与 npm。以下步骤使用独立的本地 SQLite 数据库。
 
 ```powershell
 cd backend
@@ -38,7 +38,7 @@ npm ci
 npm run dev
 ```
 
-打开 http://localhost:5173 。账号来自自己的 backend/.env，线上演示口令不等于本地口令。
+打开 http://localhost:5173 。使用自己在 `backend/.env` 中配置的本地账号登录。
 
 ```powershell
 # 前端测试与构建
@@ -62,4 +62,4 @@ python tests/test_auth.py
 
 Web 骨架参考团队 [XINGTU](https://github.com/Talent-Star-Map/XINGTU)，使用 React、FastAPI、Three.js、Leaflet、ECharts 等第三方组件，各自权利与许可证保持。此仓库为源码公开展示，尚未另行授予覆盖所有代码和素材的统一开源许可证。
 
-本次从本地 Web 工作区按白名单创建全新历史，不公开旧私有仓库的研究文件与历史。2026-11-10 导出快照的文件哈希见[当时的发布清单](docs/release-manifest.json)。当前检查结果见 [验证记录](docs/VALIDATION.md)。
+本次从本地 Web 工作区按白名单创建全新历史，不公开旧私有仓库的研究文件与历史。2026-11-10 导出快照的文件哈希见[当时的发布清单](docs/release-manifest.json)。2026-11-10 发布时的检查结果见[验证记录](docs/VALIDATION.md)。
